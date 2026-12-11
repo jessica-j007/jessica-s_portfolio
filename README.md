@@ -3,7 +3,7 @@
 A personal portfolio website showcasing my education, projects, and skills.
 Built with plain **HTML, CSS and Bootstrap** as a single, responsive page.
 
-🔗 **Live site:** https://jessica-j007.github.io/
+🔗 **Live site:** https://jessica-j007.github.io/jessica-s_portfolio/
 
 ## About Me
 B.Tech student in Computer Science and Business Systems (CSBS) at
